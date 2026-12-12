@@ -1,0 +1,35 @@
+# Python runtime
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.pytest_cache/
+setup-logs/
+
+# Local research, voice samples, vector store, and generated drafts
+data/sources/*
+!data/sources/.gitkeep
+data/style_samples/*
+!data/style_samples/.gitkeep
+chroma_db/
+output/
+.ollama-models/
+
+# Node / Electron
+node_modules/
+npm-debug.log*
+electron/dist/
+electron/release/
+dist/
+release/
+*.asar
+*.log
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
